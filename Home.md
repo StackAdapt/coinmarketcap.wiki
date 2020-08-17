@@ -1,1 +1,4 @@
-Welcome to the coinmarketcap wiki!
+* [[Fiat Currencies|Fiat-Currencies]]
+* [[/coinmarketcap/map|Map]]
+* [[/coinmarketcap/quotes|Quotes]]
+* [[Common Structures|Structures]]
