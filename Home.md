@@ -1,4 +1,7 @@
-* [[Fiat Currencies|Fiat-Currencies]]
+## Data Types
+* [[Structures|Structures]]
+* [[Supported Fiat Currencies|Fiat-Currencies]]
+
+## Endpoints
 * [[/coinmarketcap/map|Map]]
 * [[/coinmarketcap/quotes|Quotes]]
-* [[Common Structures|Structures]]
